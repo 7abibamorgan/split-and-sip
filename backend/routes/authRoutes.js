@@ -1,6 +1,13 @@
-// Split & Sip: routes (filled in by the owner of this use case)
+// Split & Sip: the auth routes (Lab 9)
 import express from "express";
+import {
+  handleRegister,
+  handleLogin,
+} from "../controllers/authController.js";
 
 const router = express.Router();
+
+router.post("/register", handleRegister);
+router.post("/login", handleLogin);
 
 export default router;
