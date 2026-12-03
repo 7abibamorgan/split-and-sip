@@ -154,5 +154,7 @@ body, button, input, select { font-family: "Quicksand", system-ui, sans-serif; f
 .header h1, .page h2 { font-family: "Pacifico", cursive; font-weight: 400; }
 strong, b, button, label { font-weight: 700; }
 
-/* Links inside pages are pink too (not the browser's purple) */
-.page a { color: #d63384; }
+/* Everything pink, nothing blue: links, the progress bar, dates, clicked boxes */
+a { color: #d63384; }
+body { accent-color: #d63384; }
+input:focus, select:focus { outline: 2px solid #d63384; }
